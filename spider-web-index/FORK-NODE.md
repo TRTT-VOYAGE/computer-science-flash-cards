@@ -7,5 +7,6 @@
 - Upstream source (reference only): `jwasham/computer-science-flash-cards`
 - PR target: this repository's own `main` branch only.
 - Upstream PR: **NOT OPENED**.
-- Scope: documentation-only lineage record; no runtime integration or deployment claim.
+- Upstream license: CC-BY-SA-4.0, verified from upstream license.md: https://github.com/jwasham/computer-science-flash-cards/blob/main/license.md.
+- Scope: documentation-only lineage record; no source code or original README changed.
 - State at creation: OPEN / UNMERGED.
